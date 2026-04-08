@@ -1,0 +1,137 @@
+body {
+    background-image: url("/img/parchment.jpg");
+    font-family: "Georgia", "Times New Roman", serif;
+    color: #3b2f1c;
+    margin: 0;
+    padding: 40px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.page {
+    background: rgba(255, 248, 220, 0.9); 
+    max-width: 700px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 10px;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,0.3),
+        inset 0 0 10px rgba(0,0,0,0.1);
+}
+
+form {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(0,0,0,0.15);
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+strong {
+    font-weight: bold !important;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+
+    background-color: #fdf6e3;
+    border: 1px solid #bfa77a;
+    border-radius: 5px;
+
+    font-family: inherit;
+}
+
+button {
+    color: #2b1f0f;
+    background-color: #c2a46f;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 16px;
+
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a67c2d;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.quote-entry {
+    margin-bottom: 30px;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.15);
+}
+
+.quote-entry:last-child {
+    border-bottom: none;
+}
+
+.quote-text {
+    font-size: 1.4em;
+    line-height: 1.7;
+    margin-bottom: 10px;
+    text-align: center;
+    color: #2f2416;
+}
+
+.quote-author {
+    text-align: right;
+    font-size: 1.05em;
+    margin: 0;
+    color: #5a4630;
+}
+
+.author-link {
+    color: #6b4f2a;
+    text-decoration: none;
+    border-bottom: 1px dotted #6b4f2a;
+    transition: all 0.3s ease;
+}
+
+.author-link:hover {
+    color: #a67c2d;
+    border-bottom: 1px solid #a67c2d;
+}
+
+.custom-modal {
+    background: #fdf6e3;
+    color: #3b2f1c;
+    font-family: "Georgia", "Times New Roman", serif;
+    border: 1px solid #bfa77a;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.modal-header,
+.modal-footer {
+    border-color: rgba(0,0,0,0.12);
+}
+
+.modal-title {
+    font-family: "Georgia", "Times New Roman", serif;
+}
+
+.modal-body {
+    padding: 20px;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    font-size: smaller;
+}
